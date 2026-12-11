@@ -41,11 +41,11 @@ A local CLI that agents run to create AWS accounts and provision any AWS resourc
 - Agent skill: `skill/SKILL.md` is what agents in other repos follow. Change it in the same commit as any change to the command flow.
 - The writing rules cover CLI messages too.
 
-<!-- BEGIN:ai-tools-rules quality code security git writing prds -->
+<!-- BEGIN:ai-tools-rules v1.0.0 quality code security git writing prds -->
 
 ## Shared rules
 
-This block is copied from the shared rules at https://github.com/grezxune/ai-tools, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
+This block is copied from version 1.0.0 of the shared rules at https://github.com/grezxune/ai-tools, and every sync rewrites it, so a change belongs there. A rule elsewhere in this file wins over a rule here.
 
 ### Quality bar
 

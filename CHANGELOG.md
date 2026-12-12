@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `AGENTS.md` carries the shared agent rules in a block that a sync rewrites. The file's own copies of those rules and the retired 200-line file target are gone.
+- The PRD template asks for a Quality section.
+
 ## 0.2.0 - 2026-11-23
 
 - Sign-in moves to IAM Identity Center. `bootstrap` creates the `AwsKitAdmin` and `AwsKitReadOnly` permission sets, gives you both in the management account, and writes your AWS profiles. It no longer creates the operator IAM user. One `aws sso login --profile aws-kit` covers every account.
